@@ -1,0 +1,14 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #405b91;
+  border-color: #405b91;
+}

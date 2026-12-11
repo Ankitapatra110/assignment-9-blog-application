@@ -1,0 +1,14 @@
+
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "My First Blog",
+      "author": "Admin",
+      "content": "Welcome to my blog application. This is my first blog post.",
+      "image": "",
+      "video": "",
+      "date": "2026-12-11"
+    }
+  ]
+}
